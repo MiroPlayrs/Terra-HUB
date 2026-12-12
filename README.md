@@ -4,7 +4,7 @@
 
 Можно проходить Calamity в одиночку, а по вечерам играть с друзьями с другим набором модов. Для каждого прохождения создайте отдельную сборку. У неё будут свои моды, настройки, локальные миры и персонажи. Чтобы переключиться, выберите нужную сборку и нажмите **Играть**.
 
-**[Скачать установщик для Windows x64](https://github.com/MiroPlayrs/Terra-HUB/releases/download/v0.1.21/TERRA-HUB-0.1.21-x64-setup.exe)** · [Скачать переносную версию (ZIP)](https://github.com/MiroPlayrs/Terra-HUB/releases/download/v0.1.21/TERRA-HUB-0.1.21-x64-portable.zip) · [Все версии](https://github.com/MiroPlayrs/Terra-HUB/releases)
+**[Скачать установщик для Windows x64](https://github.com/MiroPlayrs/Terra-HUB/releases/download/v0.1.21/TERRA-HUB-0.1.21-x64-setup.exe)**
 
 ## Первый запуск
 
